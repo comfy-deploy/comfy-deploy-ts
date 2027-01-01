@@ -15,6 +15,7 @@
     "lint": "eslint --cache --max-warnings=0 src",
     "build:mcp": "bun src/mcp-server/build.mts",
     "build": "npm run build:mcp && tsc",
+    "prepack": "node scripts/check-package.cjs",
     "prepublishOnly": "npm run build"
   },
   "peerDependencies": {

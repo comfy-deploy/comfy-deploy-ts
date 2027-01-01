@@ -24,6 +24,8 @@ typescript:
     devDependencies: {}
     peerDependencies: {}
   additionalPackageJSON: {}
+  additionalScripts:
+    prepack: node scripts/check-package.cjs
   author: comfydeploy
   clientServerStatusCodesAsErrors: true
   defaultErrorName: SDKError
